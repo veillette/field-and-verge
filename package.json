@@ -12,6 +12,6 @@
     "test:browser": "node --test test/browser.js"
   },
   "devDependencies": {
-    "playwright": "1.66.0"
+    "playwright": "1.66.1"
   }
 }
